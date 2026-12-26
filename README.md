@@ -19,7 +19,7 @@ A small Python script that sends a Discord message when your Raspberry Pi gets t
 
 ```bash
 sudo apt install -y git python3-requests tmux
-git clone <https://github.com/obvluuv-spec/temp_alarm.git> temp-alarm
+git clone https://github.com/obvluuv-spec/temp_alarm.git temp-alarm
 cd temp-alarm
 nano webhook_url.txt    # paste your webhook URL
 chmod 600 webhook_url.txt
